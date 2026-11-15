@@ -26,7 +26,7 @@
   root@atelier:/# ping -c 4 8.8.8.8
   ping: connect: Network is unreachable
   ```
-  *(Insérer ici votre capture d'écran de `ip a` / `ip route` avant correction)*
+
 * **Déduction :** Le client ne dispose pas de route vers l'extérieur (passerelle manquante ou configuration IP incomplète), ce qui empêche tout paquet de quitter le réseau local `192.168.0.0/24`.
 
 ### Outil 2 : Logs du service DHCP (`dhcpd -d`) et `netstat`
@@ -40,7 +40,7 @@
 * **Machine / Lien et paramètres :** Capture sur le lien réseau reliant le serveur DHCP au reste du réseau avec le filtre `dhcp`.
 * **Output attendu :** Paquets `DHCP Offer` et `DHCP Ack` contenant l'Option 1 (Subnet Mask `255.255.255.0`), l'Option 3 (Router `192.168.0.254`) et l'Option 6 (DNS `192.168.0.1`).
 * **Output obtenu :**
-  *(Insérer ici la capture Wireshark montrant les options DHCP)*
+ 
 * **Déduction :** L'analyse des trames DHCP permet de vérifier les options exactes transmises par le serveur au client lors de l'attribution du bail.
 
 ---
@@ -78,7 +78,7 @@
      ```
   2. Vérification dans Wireshark des options distribuées (`Subnet: 255.255.255.0`, `Router: 192.168.0.254`, `DNS: 192.168.0.1`).
   3. Test de connectivité réussi via `ip route` et `ping -c 4 8.8.8.8` :
-     *(Insérer ici la capture d'écran finale montrant la route par défaut et le succès du ping vers 8.8.8.8)*
+    
 
 ---
 
