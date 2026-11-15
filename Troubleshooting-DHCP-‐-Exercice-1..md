@@ -33,8 +33,7 @@
 * **Machine et paramètres :** Exécutés sur le serveur DHCP (`dhcpd -d` dans `/etc/dhcp/` et `netstat -tulnp`).
 * **Output attendu :** Écoute active sur le port UDP 67 et traitement normal des requêtes clients (`DHCPDISCOVER`, `DHCPOFFER`, `DHCPREQUEST`, `DHCPACK`).
 * **Output obtenu :**
-  *(Coller ici les logs `dhcpd -d` et le résultat de `netstat -tulnp`)*
-* **Déduction :** Le service DHCP est bien démarré et écoute sur le réseau. L'anomalie provient des paramètres distribués aux clients.
+
 
 ### Outil 3 : Wireshark
 * **Machine / Lien et paramètres :** Capture sur le lien réseau reliant le serveur DHCP au reste du réseau avec le filtre `dhcp`.
