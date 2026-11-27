@@ -1,4 +1,4 @@
-# Rapport de troubleshooting DNS/DHCP -- Situation 1
+# Rapport de troubleshooting DNS/DHCP - Situation 1
 
 **Étudiant :** KEMTIO TSOPMEJIO Ange Donald\
 **Date :** 27 novembre 2026\
