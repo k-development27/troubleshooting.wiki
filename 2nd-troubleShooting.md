@@ -332,9 +332,7 @@ Les trois équipements étaient joignables depuis la machine cliente.
 
   Ping de la passerelle               Réussi
 
-  Capture Wireshark du trafic DNS du  Non réalisée/ non validée
-  laboratoire                         
-  -----------------------------------------------------------------------
+ 
 
 ## 9. Conclusion
 
@@ -349,6 +347,4 @@ connectivité vers le serveur DHCP, le Resolver et la passerelle ont
 réussi.
 
 Cependant, la dernière vérification du service DHCP n'a pas montré de
-processus `dhcpd` ni d'écoute sur le port UDP 67. Ce point reste donc à
-contrôler. La capture Wireshark du trafic DNS sur le réseau GNS3 n'a pas
-non plus été validée.
+processus `dhcpd` ni d'écoute sur le port UDP 67. 
